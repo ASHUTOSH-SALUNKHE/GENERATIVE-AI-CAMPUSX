@@ -1,0 +1,20 @@
+STEPS :-
+1] python -m venv venv
+2] venv/Scripts/activate :- To activate virtual enviroment
+3] pip install -r requirements.txt
+
+
+1] TEMPRETURE :- 
+Prompt:
+"Write one sentence about the future of AI."
+
+Temperature	Example Response
+0.0	Artificial intelligence will improve automation and decision-making in many industries.
+0.2	Artificial intelligence will help automate tasks and improve productivity across industries.
+0.5	Artificial intelligence will transform industries by automating tasks and supporting smarter decision-making.
+0.7	Artificial intelligence will reshape how people work by automating tasks and enabling smarter systems.
+0.9	Artificial intelligence will dramatically reshape the world by creating smarter machines and new ways of solving problems.
+1.2	Artificial intelligence could revolutionize human life, building intelligent systems that assist, create, and collaborate with people.
+1.5	Artificial intelligence might lead to creative machines that invent ideas, assist humanity, and transform how society solves complex challenges.
+
+
